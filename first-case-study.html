@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ikram Abir — Product UX/UI Designer. I turn user frustrations into seamless experiences.">
+    <title>First Case Study</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+
+    <!-- ============================================================
+      NAVBAR
+    ============================================================ -->
+    <nav class="navbar navbar-expand-lg site-nav" id="siteNav">
+      <div class="container-fluid site-nav__bar">
+
+        <a class="site-nav__mark" href="#home" aria-label="Ikram Abir — home">IA</a>
+
+        <button class="navbar-toggler site-nav__toggle" type="button"
+                data-bs-toggle="collapse" data-bs-target="#primaryNav"
+                aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="site-nav__burger"></span>
+        </button>
+
+        <div class="collapse navbar-collapse site-nav__panel justify-content-center" id="primaryNav">
+          <ul class="navbar-nav site-nav__list">
+            <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+            <li class="nav-item"><a class="nav-link is-active" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="about-me.html">About me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- ============================================================
+     CASE STUDY — HERO
+    ============================================================ -->
+    <main class="cs" style="--case-accent:#2563EB; --case-accent-2:#60A5FA;">
+
+      <header class="cs-hero" data-stagger="100">
+
+        <div class="cs-hero__atmos" aria-hidden="true">
+          <span class="glow glow--rose"></span>
+          <span class="glow glow--violet"></span>
+        </div>
+
+        <div class="cs__inner">
+
+          <div class="cs-hero__top">
+
+            <div class="cs-hero__copy">
+              <p class="cs-hero__client" data-anim="up">Emploitic</p>
+
+              <h1 class="cs-hero__title" data-anim="up">
+                Optimizing a Landing Page for
+                <span class="cs-hero__accent">Better Conversion</span>
+              </h1>
+
+              <p class="cs-hero__lede" data-anim="up">
+                A landing page redesign aimed at aligning user needs with business goals
+                through clearer messaging and focused CTAs.
+              </p>
+
+              <a class="cs-btn" href="https://www.figma.com/design/2WoXgScSTtwafIaYfnxXxq/Emploitic-s-Landing-Page?node-id=0-1&t=wmY45uL9MuB86879-1" target="_blank" data-anim="up">
+                <span>View Prototype</span>
+                <svg class="cs-btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5"
+                        fill="none" stroke="currentColor" stroke-width="1.7"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+
+            <!-- outer li-equivalent owns the tilt, inner owns the reveal -->
+            <div class="cs-meta">
+              <dl class="cs-meta__card" data-anim="zoom">
+                <div class="cs-meta__row">
+                  <dt>Role</dt>
+                  <dd>UX/UI Designer</dd>
+                </div>
+                <div class="cs-meta__row">
+                  <dt>Duration</dt>
+                  <dd>~3 Weeks</dd>
+                </div>
+                <div class="cs-meta__row">
+                  <dt>Year</dt>
+                  <dd>Personal Project (Redesign)</dd>
+                </div>
+              </dl>
+            </div>
+
+          </div>
+
+          <figure class="cs-shot">
+            <div class="cs-shot__in" data-anim="up">
+              <img src="assets/images/case-landing-page.png"
+                   alt="Emploitic landing page redesign shown on a laptop"
+                   width="" height="" data-parallax="22" loading="eager">
+            </div>
+          </figure>
+
+        </div>
+      </header>
+
+      <!-- ============================================================
+       01 — CONTEXT & GOAL
+      ============================================================ -->
+      <section class="cs-sec" id="context" data-stagger="90">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head" data-anim="up">
+            <span class="cs-sec__num" aria-hidden="true">01</span>
+            <h2 class="cs-sec__title">Context &amp; Goal</h2>
+          </header>
+
+          <div class="cs-prose">
+            <p data-anim="up">
+              Emploitic is a recruitment platform used by companies to find candidates.
+            </p>
+
+            <p data-anim="up">The recruiter landing page is critical because it should:</p>
+
+            <ul class="cs-list" data-anim="up">
+              <li>Explain the value quickly</li>
+              <li>Build trust</li>
+              <li>Push users to start using the product (conversion)</li>
+            </ul>
+          </div>
+
+          <div class="cs-pair">
+
+            <article class="cs-note cs-note--problem" data-anim="up">
+              <span class="cs-note__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7.6v5.2"/>
+                  <path d="M12 16.4h.01"/>
+                </svg>
+              </span>
+              <div class="cs-note__body">
+                <h3 class="cs-note__name">The Problem</h3>
+                <p class="cs-note__text">
+                  The original landing page lacked clarity, hierarchy, and strong conversion
+                  focus, making it harder for recruiters to quickly understand the value and
+                  take action.
+                </p>
+              </div>
+            </article>
+
+            <span class="cs-pair__link" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v15m0 0-5.5-5.5M12 19l5.5-5.5"/>
+              </svg>
+            </span>
+
+            <article class="cs-note cs-note--goal" data-anim="up">
+              <span class="cs-note__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="8.6"/>
+                  <circle cx="12" cy="12" r="4.6"/>
+                  <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+              <div class="cs-note__body">
+                <h3 class="cs-note__name">The Goal</h3>
+                <p class="cs-note__text">
+                  Improve clarity, visual hierarchy, and messaging to help recruiters quickly
+                  understand the platform&rsquo;s value and increase conversion rates.
+                </p>
+              </div>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+       02 — ANALYSIS OF THE ORIGINAL DESIGN
+      ============================================================ -->
+      <section class="cs-sec cs-sec--tint" id="analysis" data-stagger="90">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head" data-anim="up">
+            <span class="cs-sec__num" aria-hidden="true">02</span>
+            <h2 class="cs-sec__title">Analysis of the Original Design <span class="cs-sec__sub">(Key Issues)</span></h2>
+          </header>
+
+          <ul class="issues">
+
+            <li class="issue" data-anim="up">
+              <div class="issue__head">
+                <span class="issue__badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2.4" stroke-linecap="round">
+                    <path d="M8 8l8 8M16 8l-8 8"/>
+                  </svg>
+                </span>
+                <h3 class="issue__name">Ineffective Imagery</h3>
+              </div>
+              <p class="issue__desc">
+                Unclear visuals, ineffective design, and poor product communication.
+              </p>
+              <figure class="issue__shot">
+                <img src="assets/images/case1-issue-imagery.png"
+                     alt="Original hero section with unclear product imagery" loading="lazy">
+              </figure>
+            </li>
+
+            <li class="issue" data-anim="up">
+              <div class="issue__head">
+                <span class="issue__badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2.4" stroke-linecap="round">
+                    <path d="M8 8l8 8M16 8l-8 8"/>
+                  </svg>
+                </span>
+                <h3 class="issue__name">Unclear Value Proposition</h3>
+              </div>
+              <p class="issue__desc">
+                The messaging lacked clarity, persuasive impact, and an engaging tone that
+                effectively communicated value to users.
+              </p>
+              <figure class="issue__shot">
+                <img src="assets/images/case1-issue-value.png"
+                     alt="Original headline and supporting copy" loading="lazy">
+              </figure>
+            </li>
+
+            <li class="issue" data-anim="up">
+              <div class="issue__head">
+                <span class="issue__badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2.4" stroke-linecap="round">
+                    <path d="M8 8l8 8M16 8l-8 8"/>
+                  </svg>
+                </span>
+                <h3 class="issue__name">Weak CTA Hierarchy and Clarity</h3>
+              </div>
+              <p class="issue__desc">
+                Multiple competing CTAs created confusion, with no clear primary action or
+                visual hierarchy.
+              </p>
+              <figure class="issue__shot">
+                <img src="assets/images/case1-issue-cta.png"
+                     alt="Three competing calls to action with identical visual weight" loading="lazy">
+              </figure>
+            </li>
+
+            <li class="issue" data-anim="up">
+              <div class="issue__head">
+                <span class="issue__badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="2.4" stroke-linecap="round">
+                    <path d="M8 8l8 8M16 8l-8 8"/>
+                  </svg>
+                </span>
+                <h3 class="issue__name">Cluttered &lsquo;Nos Solutions&rsquo; Section</h3>
+              </div>
+              <p class="issue__desc">
+                Dense, unclear content that reduced readability and broke simplicity principles.
+              </p>
+              <figure class="issue__shot">
+                <img src="assets/images/case1-issue-solutions.png"
+                     alt="Dense three-column solutions section" loading="lazy">
+              </figure>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+       03 — DESIGN PRINCIPLES
+       ============================================================ -->
+      <section class="cs-sec" id="principles" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head" data-anim="up">
+            <span class="cs-sec__num" aria-hidden="true">03</span>
+            <h2 class="cs-sec__title">Design Principles</h2>
+          </header>
+
+          <div class="cs-prose">
+            <p data-anim="up">
+              To address these issues, I focused on a conversion-driven and clarity-first
+              approach:
+            </p>
+          </div>
+
+          <ul class="principles">
+            <li class="principle" data-anim="up">
+              <span class="principle__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="principle__text">Focus on a Single Goal (Conversion First)</span>
+            </li>
+            <li class="principle" data-anim="up">
+              <span class="principle__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="principle__text">Modernize the Visual Design</span>
+            </li>
+            <li class="principle" data-anim="up">
+              <span class="principle__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="principle__text">Improve Visual Hierarchy</span>
+            </li>
+            <li class="principle" data-anim="up">
+              <span class="principle__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="principle__text">Improve Trust &amp; Credibility</span>
+            </li>
+          </ul>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           04 — THE SOLUTION
+      ============================================================ -->
+      <section class="cs-sec cs-sec--tint" id="solution" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head" data-anim="up">
+            <span class="cs-sec__num" aria-hidden="true">04</span>
+            <h2 class="cs-sec__title">The Solution</h2>
+          </header>
+
+          <div class="fixes">
+
+            <!-- ---- fix 01 ---- -->
+            <article class="fix" data-anim="up">
+              <div class="fix__body">
+                <h3 class="fix__name">
+                  <span class="fix__tick" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m5 12.5 4.5 4.5L19 7"/>
+                    </svg>
+                  </span>
+                  Hero Refresh: Clarity, Space &amp; Engagement
+                </h3>
+
+                <p class="fix__tag fix__tag--before">Before</p>
+                <ul class="fix__list fix__list--before">
+                  <li>The hero felt cramped and unclear, making a weak first impression.</li>
+                </ul>
+
+                <p class="fix__tag fix__tag--after">After</p>
+                <ul class="fix__list">
+                  <li>Added left and right padding</li>
+                  <li>Improved visual hierarchy</li>
+                  <li>Refined the value proposition with a more engaging tone</li>
+                  <li>Replaced the generic image with a short explanatory video</li>
+                  <li>Made the CTA clearer and more prominent</li>
+                </ul>
+              </div>
+
+              <figure class="fix__shot">
+                <img src="assets/images/case1-fix-hero.png"
+                     alt="Redesigned hero section with a clearer headline and single CTA" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- fix 02 ---- -->
+            <article class="fix" data-anim="up">
+              <div class="fix__body">
+                <h3 class="fix__name">
+                  <span class="fix__tick" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m5 12.5 4.5 4.5L19 7"/>
+                    </svg>
+                  </span>
+                  Reinforced Trust with Social Proof
+                </h3>
+
+                <p class="fix__tag fix__tag--before">Before</p>
+                <ul class="fix__list fix__list--before">
+                  <li>Trust elements were present but not emphasized.</li>
+                </ul>
+
+                <p class="fix__tag fix__tag--after">After</p>
+                <ul class="fix__list">
+                  <li>I added recognizable company logos to reinforce credibility and familiarity.</li>
+                </ul>
+              </div>
+
+              <figure class="fix__shot">
+                <img src="assets/images/case1-fix-trust.png"
+                     alt="Trusted-by logo row" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- fix 03 ---- -->
+            <article class="fix" data-anim="up">
+              <div class="fix__body">
+                <h3 class="fix__name">
+                  <span class="fix__tick" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m5 12.5 4.5 4.5L19 7"/>
+                    </svg>
+                  </span>
+                  Simplified Data &amp; Improved Readability
+                </h3>
+
+                <p class="fix__tag fix__tag--before">Before</p>
+                <ul class="fix__list fix__list--before">
+                  <li>Key metrics were less scannable and visually less impactful.</li>
+                </ul>
+
+                <p class="fix__tag fix__tag--after">After</p>
+                <ul class="fix__list">
+                  <li>Simplified numbers (e.g., 1.5M instead of 1,500,000)</li>
+                  <li>Introduced clearer, more engaging phrasing</li>
+                </ul>
+              </div>
+
+              <figure class="fix__shot">
+                <img src="assets/images/case1-fix-data.png"
+                     alt="Three simplified metric cards" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- fix 04 ---- -->
+            <article class="fix" data-anim="up">
+              <div class="fix__body">
+                <h3 class="fix__name">
+                  <span class="fix__tick" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m5 12.5 4.5 4.5L19 7"/>
+                    </svg>
+                  </span>
+                  Stronger &amp; More Focused CTA
+                </h3>
+
+                <p class="fix__tag fix__tag--before">Before</p>
+                <ul class="fix__list fix__list--before">
+                  <li>Competing CTAs diluted attention and added friction.</li>
+                </ul>
+
+                <p class="fix__tag fix__tag--after">After</p>
+                <ul class="fix__list">
+                  <li>Focused on a single prominent CTA (&ldquo;Essayer gratuitement&rdquo;) repeated across the page.</li>
+                </ul>
+              </div>
+
+              <figure class="fix__shot">
+                <img src="assets/images/case1-fix-cta.png"
+                     alt="Single primary call-to-action button" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- fix 05 ---- -->
+            <article class="fix" data-anim="up">
+              <div class="fix__body">
+                <h3 class="fix__name">
+                  <span class="fix__tick" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m5 12.5 4.5 4.5L19 7"/>
+                    </svg>
+                  </span>
+                  Optimized Navigation for User Flow
+                </h3>
+
+                <p class="fix__tag fix__tag--before">Before</p>
+                <ul class="fix__list fix__list--before">
+                  <li>The navigation did not effectively support user exploration or decision-making.</li>
+                </ul>
+
+                <p class="fix__tag fix__tag--after">After</p>
+                <ul class="fix__list">
+                  <li>I reorganized the navigation to better align with user intent and progression.</li>
+                </ul>
+              </div>
+
+              <figure class="fix__shot">
+                <img src="assets/images/case1-fix-nav.png"
+                     alt="Reorganized primary navigation bar" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- fix 06 ---- -->
+            <article class="fix" data-anim="up">
+              <div class="fix__body">
+                <h3 class="fix__name">
+                  <span class="fix__tick" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                         stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m5 12.5 4.5 4.5L19 7"/>
+                    </svg>
+                  </span>
+                  Restructured Key Value Sections
+                </h3>
+
+                <p class="fix__tag fix__tag--before">Before</p>
+                <ul class="fix__list fix__list--before">
+                  <li>Dense text and a generic layout made it less engaging and harder to scan.</li>
+                </ul>
+
+                <p class="fix__tag fix__tag--after">After</p>
+                <ul class="fix__list">
+                  <li>Replaced dense text with concise, benefit-driven content</li>
+                  <li>Made the section more visual and interactive</li>
+                </ul>
+              </div>
+
+              <figure class="fix__shot">
+                <img src="assets/images/case1-fix-value.png"
+                     alt="Restructured value section with a visual example" loading="lazy">
+              </figure>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           05 — BEFORE AND AFTER
+      ============================================================ -->
+      <section class="cs-sec" id="compare" data-stagger="90">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head" data-anim="up">
+            <span class="cs-sec__num" aria-hidden="true">05</span>
+            <h2 class="cs-sec__title">Before and After</h2>
+          </header>
+
+          <div class="ba">
+
+            <a class="ba__card" href="https://entreprises.emploitic.com/?utm_source=site_emploitic&utm_medium=site_emploitic&utm_campaign=site_emploitic" target="_blank" rel="noopener" data-anim="up">
+              <span class="ba__label ba__label--before">Before</span>
+              <span class="ba__name">View Original Website</span>
+              <span class="ba__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 4.5h5.5V10"/><path d="M19.5 4.5 11 13"/>
+                  <path d="M18 14.5v4a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6h4"/>
+                </svg>
+              </span>
+            </a>
+
+            <a class="ba__card ba__card--after" href="https://www.figma.com/design/2WoXgScSTtwafIaYfnxXxq/Emploitic-s-Landing-Page?node-id=0-1&t=wmY45uL9MuB86879-1" target="_blank" download data-anim="up">
+              <span class="ba__label ba__label--after">After</span>
+              <span class="ba__name">See Full Case Study</span>
+              <span class="ba__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 4.5h5.5V10"/><path d="M19.5 4.5 11 13"/>
+                  <path d="M18 14.5v4a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6h4"/>
+                </svg>
+              </span>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       06 — EXPECTED IMPACT
+       ============================================================ -->
+      <section class="cs-sec cs-sec--tint" id="impact" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head" data-anim="up">
+            <span class="cs-sec__num" aria-hidden="true">06</span>
+            <h2 class="cs-sec__title">Expected Impact</h2>
+          </header>
+
+          <ul class="impact">
+
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">Faster understanding of product value</span>
+            </li>
+
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">
+                Improved CTA visibility
+                <span class="impact__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5"/>
+                  </svg>
+                </span>
+                <span class="impact__gain">higher conversion potential</span>
+              </span>
+            </li>
+
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">Reduced user confusion</span>
+            </li>
+
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">More engaging and modern experience</span>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           07 — WHAT I WOULD IMPROVE NEXT
+           ============================================================ -->
+      <section class="cs-sec" id="next" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head" data-anim="up">
+            <span class="cs-sec__num" aria-hidden="true">07</span>
+            <h2 class="cs-sec__title">What I Would Improve Next</h2>
+          </header>
+
+          <ol class="nexts">
+
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">01</span>
+              <span class="next__text">Add real user testing</span>
+            </li>
+
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">02</span>
+              <span class="next__text">Validate conversion improvements with data</span>
+            </li>
+
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">03</span>
+              <span class="next__text">Experiment with A/B testing for CTAs</span>
+            </li>
+
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">04</span>
+              <span class="next__text">Improve micro-interactions</span>
+            </li>
+
+          </ol>
+
+        </div>
+      </section>
+
+   </main>
+    <!-- ============================================================
+     FOOTER / CONTACT
+    ============================================================ -->
+    <footer class="outro" id="contact" data-stagger="110">
+
+      <div class="outro__inner">
+        <div class="outro__card" data-anim="zoom">
+
+          <span class="outro__aurora" aria-hidden="true"></span>
+
+          <div class="outro__body">
+
+            <h2 class="outro__title" data-anim="up">Have a project in mind?</h2>
+
+            <p class="outro__sub" data-anim="up">
+              Got a project or opportunity? I&rsquo;d love to hear about it.
+            </p>
+
+            <a class="mail" href="mailto:hello@ikramabir.com" data-anim="up">
+              <span class="mail__label">Email me</span>
+              <span class="mail__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                  <path d="m3 6.5 8.13 6.1a1.5 1.5 0 0 0 1.74 0L21 6.5"/>
+                </svg>
+              </span>
+            </a>
+
+            <ul class="social" data-anim="up">
+              <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Tiktok</a></li>
+            </ul>
+
+          </div>
+
+          <p class="outro__copy">&copy; <span id="year">2026</span> Ikram Abir &mdash;</p>
+
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

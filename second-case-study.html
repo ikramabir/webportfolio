@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ikram Abir — Product UX/UI Designer. I turn user frustrations into seamless experiences.">
+    <title>Second Case Study</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+
+    <!-- ============================================================
+      NAVBAR
+    ============================================================ -->
+    <nav class="navbar navbar-expand-lg site-nav" id="siteNav">
+      <div class="container-fluid site-nav__bar">
+
+        <a class="site-nav__mark" href="#home" aria-label="Ikram Abir — home">IA</a>
+
+        <button class="navbar-toggler site-nav__toggle" type="button"
+                data-bs-toggle="collapse" data-bs-target="#primaryNav"
+                aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="site-nav__burger"></span>
+        </button>
+
+        <div class="collapse navbar-collapse site-nav__panel justify-content-center" id="primaryNav">
+          <ul class="navbar-nav site-nav__list">
+            <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+            <li class="nav-item"><a class="nav-link is-active" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="about-me.html">About me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- ============================================================
+     CASE STUDY 02 — HERO
+     Orange accent measured from your Figma: #ED6C2A
+     ============================================================ -->
+    <main class="cs" style="--case-accent:#ED6C2A; --case-accent-2:#F59E5B;">
+
+      <header class="cs-hero cs-hero--split" data-stagger="100">
+
+        <div class="cs-hero__atmos" aria-hidden="true">
+          <span class="glow glow--peach"></span>
+          <span class="glow glow--rose"></span>
+        </div>
+
+        <div class="cs__inner">
+          <div class="cs-hero__split">
+
+            <div class="cs-hero__copy">
+              <h1 class="cs-hero__title" data-anim="up">
+                Redesigning Podcast Addict for a
+                <span class="cs-hero__accent">Better Listening Experience</span>
+              </h1>
+
+              <p class="cs-hero__lede" data-anim="up">
+                A mobile app redesign focused on simplifying navigation, improving content
+                discovery, and creating a more immersive listening experience.
+              </p>
+
+              <a class="cs-btn" href="https://www.figma.com/design/MPe10AiI7ANT7j6bcuknMq/Untitled?node-id=0-1&t=ilJDhNiwipdfLIv3-1" target="_blank" data-anim="up">
+                <span>View Prototype</span>
+                <svg class="cs-btn__arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5"
+                        fill="none" stroke="currentColor" stroke-width="1.7"
+                        stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+
+            <figure class="cs-phone">
+              <span class="cs-phone__wash" aria-hidden="true"></span>
+              <div class="cs-phone__in" data-anim="zoom">
+                <img src="assets/images/case2-hero.png"
+                     alt="Podcast Addict redesign shown on a phone"
+                     width="713" height="1027" data-parallax="24" loading="eager">
+              </div>
+            </figure>
+
+          </div>
+        </div>
+      </header>
+
+      <!-- ============================================================
+       01 — WHY THIS PROJECT
+       ============================================================ -->
+      <section class="cs-sec" id="why" data-stagger="90">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head cs-sec__head--stack" data-anim="up">
+            <span class="cs-sec__badge" aria-hidden="true">01</span>
+            <h2 class="cs-sec__title">Why this project?</h2>
+          </header>
+
+          <div class="cs-prose">
+            <p data-anim="up">
+              Podcast Addict is a powerful app loved by podcast enthusiasts.
+            </p>
+            <p data-anim="up">
+              However, the experience feels overwhelming for new users due to visual clutter,
+              weak hierarchy, and a feature-first approach.
+            </p>
+            <p data-anim="up">
+              I explored how the experience could be simplified while preserving its power
+              &mdash; putting content and listening at the center.
+            </p>
+          </div>
+
+          <ul class="pillars">
+
+            <li class="pillar" data-anim="up">
+              <span class="pillar__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 12.5 4.5 4.5L19 7"/>
+                </svg>
+              </span>
+              <h3 class="pillar__name">User-first</h3>
+              <p class="pillar__desc">Focus on real user needs and listening behavior.</p>
+            </li>
+
+            <li class="pillar" data-anim="up">
+              <span class="pillar__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 12.5 4.5 4.5L19 7"/>
+                </svg>
+              </span>
+              <h3 class="pillar__name">Clarity</h3>
+              <p class="pillar__desc">Simplified hierarchy and intentional design.</p>
+            </li>
+
+            <li class="pillar" data-anim="up">
+              <span class="pillar__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 12.5 4.5 4.5L19 7"/>
+                </svg>
+              </span>
+              <h3 class="pillar__name">Joyful experience</h3>
+              <p class="pillar__desc">Make discovering and listening effortless.</p>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+       02 — ANALYSIS OF THE ORIGINAL DESIGN
+       ============================================================ -->
+      <section class="cs-sec cs-sec--tint" id="analysis" data-stagger="90">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head cs-sec__head--stack" data-anim="up">
+            <span class="cs-sec__badge" aria-hidden="true">02</span>
+            <h2 class="cs-sec__title">
+              Analysis of the Original Design <span class="cs-sec__sub">(Key Issues)</span>
+            </h2>
+          </header>
+
+          <div class="screens">
+
+            <!-- ---------- screen A ---------- -->
+            <article class="screen" data-anim="up">
+
+              <p class="screen__label">
+                <span class="screen__idx" aria-hidden="true">01</span>
+                First launch (Empty state)
+              </p>
+
+              <div class="screen__grid">
+
+                <figure class="screen__shot">
+                  <img src="assets/images/case2-original-a.png"
+                       alt="Podcast Addict first-launch screen, original design" loading="lazy">
+                </figure>
+
+                <ul class="notes">
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">1</span>
+                    <div>
+                      <h3 class="note__name">Hidden primary action</h3>
+                      <p class="note__desc">The most important action is buried in the toolbar.</p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">2</span>
+                    <div>
+                      <h3 class="note__name">Instruction-heavy empty state</h3>
+                      <p class="note__desc">
+                        Users are presented with a large block of instructional text instead of
+                        being guided through action.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">3</span>
+                    <div>
+                      <h3 class="note__name">No clear starting point</h3>
+                      <p class="note__desc">Focus is on settings instead of helping users listen.</p>
+                    </div>
+                  </li>
+                </ul>
+
+              </div>
+            </article>
+
+            <!-- ---------- screen B ---------- -->
+            <article class="screen" data-anim="up">
+
+              <p class="screen__label">
+                <span class="screen__idx" aria-hidden="true">02</span>
+                Home / discovery
+              </p>
+
+              <div class="screen__grid">
+
+                <figure class="screen__shot">
+                  <img src="assets/images/case2-original-b.png"
+                       alt="Podcast Addict home and discovery screen, original design" loading="lazy">
+                </figure>
+
+                <ul class="notes">
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">1</span>
+                    <div>
+                      <h3 class="note__name">Hidden primary action</h3>
+                      <p class="note__desc">The most important action is buried in the toolbar.</p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">2</span>
+                    <div>
+                      <h3 class="note__name">Instruction-heavy empty state</h3>
+                      <p class="note__desc">
+                        Users are presented with a large block of instructional text instead of
+                        being guided through action.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">3</span>
+                    <div>
+                      <h3 class="note__name">No clear starting point</h3>
+                      <p class="note__desc">Focus is on settings instead of helping users listen.</p>
+                    </div>
+                  </li>
+                </ul>
+
+              </div>
+            </article>
+
+            <!-- ---------- screen C ---------- -->
+            <article class="screen" data-anim="up">
+
+              <p class="screen__label">
+                <span class="screen__idx" aria-hidden="true">03</span>
+                Category browsing
+              </p>
+
+              <div class="screen__grid">
+                <figure class="screen__shot">
+                  <img src="assets/images/case2-original-c.png"
+                       alt="Podcast Addict category list, original design" loading="lazy">
+                </figure>
+
+                <ul class="notes">
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">1</span>
+                    <div>
+                      <h3 class="note__name">Category overload</h3>
+                      <p class="note__desc">
+                        A long list of categories requires heavy scanning and slows down
+                        exploration.
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- ---------- screen D ---------- -->
+            <article class="screen" data-anim="up">
+
+              <p class="screen__label">
+                <span class="screen__idx" aria-hidden="true">04</span>
+                Home with one subscription
+              </p>
+
+              <div class="screen__grid">
+                <figure class="screen__shot">
+                  <img src="assets/images/case2-original-d.png"
+                       alt="Podcast Addict home screen with a single subscription" loading="lazy">
+                </figure>
+
+                <ul class="notes">
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">1</span>
+                    <div>
+                      <h3 class="note__name">Hidden primary action</h3>
+                      <p class="note__desc">The most important action is buried in the toolbar.</p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">2</span>
+                    <div>
+                      <h3 class="note__name">Home feels sparse and inactive</h3>
+                      <p class="note__desc">
+                        Large empty areas make the Home experience feel inactive rather than
+                        content-focused.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">3</span>
+                    <div>
+                      <h3 class="note__name">Intrusive ad placement</h3>
+                      <p class="note__desc">
+                        Advertising sits directly above the player, competing with playback
+                        for attention.
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- ---------- screen E ---------- -->
+            <article class="screen" data-anim="up">
+
+              <p class="screen__label">
+                <span class="screen__idx" aria-hidden="true">05</span>
+                Search
+              </p>
+
+              <div class="screen__grid">
+                <figure class="screen__shot">
+                  <img src="assets/images/case2-original-e.png"
+                       alt="Podcast Addict search screen with advanced filters" loading="lazy">
+                </figure>
+
+                <ul class="notes">
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">1</span>
+                    <div>
+                      <h3 class="note__name">Advanced filters dominate the experience</h3>
+                      <p class="note__desc">
+                        Search begins with technical filtering options instead of helping users
+                        find content quickly.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">2</span>
+                    <div>
+                      <h3 class="note__name">High cognitive load</h3>
+                      <p class="note__desc">
+                        Multiple filters, toggles and search options increase decision-making
+                        before users can search.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">3</span>
+                    <div>
+                      <h3 class="note__name">Poor visual hierarchy</h3>
+                      <p class="note__desc">
+                        Search filters and settings receive more emphasis than the search input
+                        itself.
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- ---------- screen F ---------- -->
+            <article class="screen" data-anim="up">
+
+              <p class="screen__label">
+                <span class="screen__idx" aria-hidden="true">06</span>
+                Podcast detail
+              </p>
+
+              <div class="screen__grid">
+                <figure class="screen__shot">
+                  <img src="assets/images/case2-original-f.png"
+                       alt="Podcast Addict podcast detail screen" loading="lazy">
+                </figure>
+
+                <ul class="notes">
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">1</span>
+                    <div>
+                      <h3 class="note__name">High cognitive load</h3>
+                      <p class="note__desc">
+                        Multiple filters, toggles and search options increase decision-making
+                        before users can search.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">2</span>
+                    <div>
+                      <h3 class="note__name">Poor visual hierarchy</h3>
+                      <p class="note__desc">
+                        Search filters and settings receive more emphasis than the search input
+                        itself.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">3</span>
+                    <div>
+                      <h3 class="note__name">Unorganized suggested searches</h3>
+                      <p class="note__desc">
+                        Suggested searches are displayed as a long list, making them difficult
+                        to scan and explore.
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- ---------- screen G — full width ---------- -->
+            <article class="screen screen--wide" data-anim="up">
+
+              <p class="screen__label">
+                <span class="screen__idx" aria-hidden="true">07</span>
+                Player
+              </p>
+
+              <div class="screen__grid">
+                <figure class="screen__shot">
+                  <img src="assets/images/case2-original-g.png"
+                       alt="Podcast Addict player screen" loading="lazy">
+                </figure>
+
+                <ul class="notes">
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">1</span>
+                    <div>
+                      <h3 class="note__name">Feature-heavy interface</h3>
+                      <p class="note__desc">
+                        Numerous secondary actions increase interface complexity for a task
+                        centered on listening.
+                      </p>
+                    </div>
+                  </li>
+                  <li class="note">
+                    <span class="note__pin" aria-hidden="true">2</span>
+                    <div>
+                      <h3 class="note__name">Playback controls lack visual hierarchy</h3>
+                      <p class="note__desc">
+                        The play, skip, speed, timer, cast, and rating controls compete for
+                        attention, making it harder to identify the primary action at a glance.
+                      </p>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+       03 — DESIGN GOALS
+       ============================================================ -->
+      <section class="cs-sec" id="goals" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head cs-sec__head--stack" data-anim="up">
+            <span class="cs-sec__badge" aria-hidden="true">03</span>
+            <h2 class="cs-sec__title">Design Goals</h2>
+          </header>
+
+          <div class="cs-prose">
+            <p data-anim="up">
+              Based on the usability issues, I defined clear goals to guide every design
+              decision.
+            </p>
+          </div>
+
+          <ul class="goals">
+
+            <li class="goal" data-anim="up">
+              <span class="goal__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 4.2a2.5 2.5 0 0 0-2.5 2.5 2.4 2.4 0 0 0-1.8 4 2.5 2.5 0 0 0 .5 4.4 2.4 2.4 0 0 0 3.8 2.6 2.4 2.4 0 0 0 3.8-2.6 2.5 2.5 0 0 0 .5-4.4 2.4 2.4 0 0 0-1.8-4A2.5 2.5 0 0 0 12 4.2Z"/>
+                  <circle cx="12" cy="12" r="2.1"/>
+                </svg>
+              </span>
+              <span class="goal__num" aria-hidden="true">01</span>
+              <h3 class="goal__name">Reduce cognitive load</h3>
+              <span class="goal__rule" aria-hidden="true"></span>
+              <p class="goal__desc">
+                Simplify the experience by showing less, focusing on what&rsquo;s essential.
+              </p>
+            </li>
+
+            <li class="goal" data-anim="up">
+              <span class="goal__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="6.4"/><path d="m15.8 15.8 3.7 3.7"/>
+                </svg>
+              </span>
+              <span class="goal__num" aria-hidden="true">02</span>
+              <h3 class="goal__name">Make podcast discovery effortless</h3>
+              <span class="goal__rule" aria-hidden="true"></span>
+              <p class="goal__desc">
+                Help users find the right content quickly and with confidence.
+              </p>
+            </li>
+
+            <li class="goal" data-anim="up">
+              <span class="goal__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="8.4"/><path d="M10.4 9.1v5.8l4.7-2.9z"/>
+                </svg>
+              </span>
+              <span class="goal__num" aria-hidden="true">03</span>
+              <h3 class="goal__name">Guide attention with clarity</h3>
+              <span class="goal__rule" aria-hidden="true"></span>
+              <p class="goal__desc">
+                Use visual hierarchy to highlight what matters most at every step.
+              </p>
+            </li>
+
+            <li class="goal" data-anim="up">
+              <span class="goal__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.4 8.6V6.4a2 2 0 0 1 2-2h2.2M15.4 4.4h2.2a2 2 0 0 1 2 2v2.2M19.6 15.4v2.2a2 2 0 0 1-2 2h-2.2M8.6 19.6H6.4a2 2 0 0 1-2-2v-2.2"/>
+                  <circle cx="12" cy="12" r="2.2"/>
+                </svg>
+              </span>
+              <span class="goal__num" aria-hidden="true">04</span>
+              <h3 class="goal__name">Keep users one tap away from listening</h3>
+              <span class="goal__rule" aria-hidden="true"></span>
+              <p class="goal__desc">
+                Reduce friction between discovery and playback to create a seamless flow.
+              </p>
+            </li>
+
+          </ul>
+
+          <aside class="creed" data-anim="up">
+            <span class="creed__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                   stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8.4"/><circle cx="12" cy="12" r="4.4"/>
+                <circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/>
+              </svg>
+            </span>
+            <p class="creed__text">
+              The goal isn&rsquo;t to add more features &mdash; it&rsquo;s to create a focused,
+              enjoyable experience that helps users listen more and think less.
+            </p>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+       04 — A SIMPLER, MORE FOCUSED EXPERIENCE
+       ============================================================ -->
+      <section class="cs-sec cs-sec--tint" id="redesign" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head cs-sec__head--stack" data-anim="up">
+            <span class="cs-sec__badge" aria-hidden="true">04</span>
+            <h2 class="cs-sec__title">A simpler, more focused experience</h2>
+          </header>
+
+          <div class="cs-prose">
+            <p data-anim="up">
+              I redesigned the core screens to reduce cognitive load, highlight what matters,
+              and help users discover and listen with ease.
+            </p>
+          </div>
+
+          <div class="solutions">
+
+            <!-- ---- 01 ---- -->
+            <article class="sol" data-anim="up">
+              <div class="sol__card">
+                <span class="sol__num" aria-hidden="true">01</span>
+                <div class="sol__body">
+                  <p class="sol__kicker">Home <span>(For You)</span></p>
+                  <h3 class="sol__name">Personalized discovery at a glance</h3>
+                  <ul class="sol__list">
+                    <li>Personalized content first</li>
+                    <li>Clear sections and hierarchy</li>
+                    <li>Easy access to trending episodes</li>
+                    <li>Less clutter, more focus</li>
+                  </ul>
+                </div>
+              </div>
+              <figure class="sol__shot">
+                <img src="assets/images/case2-new-home.png"
+                     alt="Redesigned Home screen with personalized recommendations" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- 02 ---- -->
+            <article class="sol" data-anim="up">
+              <div class="sol__card">
+                <span class="sol__num" aria-hidden="true">02</span>
+                <div class="sol__body">
+                  <p class="sol__kicker">Home <span>(Following)</span></p>
+                  <h3 class="sol__name">Stay updated with new episodes</h3>
+                  <ul class="sol__list">
+                    <li>New episodes from followed shows</li>
+                    <li>Quick overview of recent activity</li>
+                    <li>Continue listening seamlessly</li>
+                    <li>Cleaner and more organized</li>
+                  </ul>
+                </div>
+              </div>
+              <figure class="sol__shot">
+                <img src="assets/images/case2-new-following.png"
+                     alt="Redesigned Following tab showing new episodes" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- 03 ---- -->
+            <article class="sol" data-anim="up">
+              <div class="sol__card">
+                <span class="sol__num" aria-hidden="true">03</span>
+                <div class="sol__body">
+                  <p class="sol__kicker">Search</p>
+                  <h3 class="sol__name">Find content quickly</h3>
+                  <ul class="sol__list">
+                    <li>Prominent search input</li>
+                    <li>Recent searches for speed</li>
+                    <li>Categories to explore content</li>
+                    <li>Fewer taps, faster discovery</li>
+                  </ul>
+                </div>
+              </div>
+              <figure class="sol__shot">
+                <img src="assets/images/case2-new-search.png"
+                     alt="Redesigned Search screen with recent searches and categories" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- 04 ---- -->
+            <article class="sol" data-anim="up">
+              <div class="sol__card">
+                <span class="sol__num" aria-hidden="true">04</span>
+                <div class="sol__body">
+                  <p class="sol__kicker">Podcast Details</p>
+                  <h3 class="sol__name">Focus on the show and episodes</h3>
+                  <ul class="sol__list">
+                    <li>Clear podcast information</li>
+                    <li>Episodes front and center</li>
+                    <li>Easy filtering and search</li>
+                    <li>Relevant recommendations</li>
+                  </ul>
+                </div>
+              </div>
+              <figure class="sol__shot">
+                <img src="assets/images/case2-new-details.png"
+                     alt="Redesigned podcast detail screen" loading="lazy">
+              </figure>
+            </article>
+
+            <!-- ---- 05 ---- -->
+            <article class="sol" data-anim="up">
+              <div class="sol__card">
+                <span class="sol__num" aria-hidden="true">05</span>
+                <div class="sol__body">
+                  <p class="sol__kicker">Player</p>
+                  <h3 class="sol__name">Clean, immersive listening</h3>
+                  <ul class="sol__list">
+                    <li>Focused playback controls</li>
+                    <li>Essential actions within reach</li>
+                    <li>Distraction-free experience</li>
+                    <li>Designed for uninterrupted listening</li>
+                  </ul>
+                </div>
+              </div>
+              <figure class="sol__shot">
+                <img src="assets/images/case2-new-player.png"
+                     alt="Redesigned player screen" loading="lazy">
+              </figure>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           05 — EXPECTED IMPACT
+           ============================================================ -->
+      <section class="cs-sec" id="impact" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head cs-sec__head--stack" data-anim="up">
+            <span class="cs-sec__badge" aria-hidden="true">05</span>
+            <h2 class="cs-sec__title">Expected Impact</h2>
+          </header>
+
+          <ul class="impact">
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">Faster podcast discovery and easier access to relevant content</span>
+            </li>
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">Reduced cognitive load and user confusion</span>
+            </li>
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">Higher engagement through a cleaner and more intuitive experience</span>
+            </li>
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">
+                Stronger CTA visibility
+                <span class="impact__arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                       stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 12h15m0 0-5.5-5.5M19 12l-5.5 5.5"/>
+                  </svg>
+                </span>
+                <span class="impact__gain">better conversion potential</span>
+              </span>
+            </li>
+            <li class="impact__item" data-anim="up">
+              <span class="impact__tick" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m8.4 12.2 2.5 2.5 4.7-5"/>
+                </svg>
+              </span>
+              <span class="impact__text">More modern, trustworthy and delightful user experience</span>
+            </li>
+          </ul>
+
+        </div>
+      </section>
+
+      <!-- ============================================================
+           06 — WHAT I WOULD IMPROVE NEXT
+           ============================================================ -->
+      <section class="cs-sec cs-sec--tint" id="next" data-stagger="80">
+        <div class="cs__inner">
+
+          <header class="cs-sec__head cs-sec__head--stack" data-anim="up">
+            <span class="cs-sec__badge" aria-hidden="true">06</span>
+            <h2 class="cs-sec__title">What I Would Improve Next</h2>
+          </header>
+
+          <ol class="nexts">
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">01</span>
+              <span class="next__text">Add real user testing</span>
+            </li>
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">02</span>
+              <span class="next__text">Validate conversion improvements with data</span>
+            </li>
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">03</span>
+              <span class="next__text">Experiment with A/B testing for CTAs</span>
+            </li>
+            <li class="next" data-anim="up">
+              <span class="next__idx" aria-hidden="true">04</span>
+              <span class="next__text">Improve micro-interactions</span>
+            </li>
+          </ol>
+
+        </div>
+      </section>
+
+    </main>
+    <!-- ============================================================
+     FOOTER / CONTACT
+    ============================================================ -->
+    <footer class="outro" id="contact" data-stagger="110">
+
+      <div class="outro__inner">
+        <div class="outro__card" data-anim="zoom">
+
+          <span class="outro__aurora" aria-hidden="true"></span>
+
+          <div class="outro__body">
+
+            <h2 class="outro__title" data-anim="up">Have a project in mind?</h2>
+
+            <p class="outro__sub" data-anim="up">
+              Got a project or opportunity? I&rsquo;d love to hear about it.
+            </p>
+
+            <a class="mail" href="mailto:hello@ikramabir.com" data-anim="up">
+              <span class="mail__label">Email me</span>
+              <span class="mail__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                  <path d="m3 6.5 8.13 6.1a1.5 1.5 0 0 0 1.74 0L21 6.5"/>
+                </svg>
+              </span>
+            </a>
+
+            <ul class="social" data-anim="up">
+              <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Tiktok</a></li>
+            </ul>
+
+          </div>
+
+          <p class="outro__copy">&copy; <span id="year">2026</span> Ikram Abir &mdash;</p>
+
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

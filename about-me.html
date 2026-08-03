@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Ikram Abir — Product UX/UI Designer. I turn user frustrations into seamless experiences.">
+    <title>Ikram Abir — Product UX/UI Designer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+
+    <!-- ============================================================
+      NAVBAR
+    ============================================================ -->
+    <nav class="navbar navbar-expand-lg site-nav" id="siteNav">
+      <div class="container-fluid site-nav__bar">
+
+        <a class="site-nav__mark" href="#home" aria-label="Ikram Abir — home">IA</a>
+
+        <button class="navbar-toggler site-nav__toggle" type="button"
+                data-bs-toggle="collapse" data-bs-target="#primaryNav"
+                aria-controls="primaryNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="site-nav__burger"></span>
+        </button>
+
+        <div class="collapse navbar-collapse site-nav__panel justify-content-center" id="primaryNav">
+          <ul class="navbar-nav site-nav__list">
+            <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+            <li class="nav-item"><a class="nav-link is-active" href="about-me.html">About me</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- ============================================================
+     ABOUT
+    ============================================================ -->
+    <main class="about" data-stagger="110">
+
+      <div class="about__atmos" aria-hidden="true">
+        <span class="glow glow--rose"></span>
+        <span class="glow glow--peach"></span>
+        <span class="glow glow--violet"></span>
+      </div>
+
+      <div class="about__inner">
+
+        <!-- ---------- intro ---------- -->
+        <div class="intro">
+
+          <figure class="portrait" data-anim="right">
+            <span class="portrait__aura" aria-hidden="true"></span>
+            <div class="portrait__frame">
+              <img src="assets/images/ikram-portrait.jpeg" alt="Ikram Abir" data-parallax="18">
+            </div>
+            <span class="portrait__dot portrait__dot--a" aria-hidden="true"></span>
+            <span class="portrait__dot portrait__dot--b" aria-hidden="true"></span>
+          </figure>
+
+          <div class="intro__copy">
+
+            <h1 class="intro__title" data-anim="up">
+              Designing simple, <span class="squiggle">human-centered</span> experiences.
+            </h1>
+
+            <p class="intro__text" data-anim="up">
+              Hi, I&rsquo;m Ikram &mdash; a UX designer who loves turning complex ideas
+              into clear, intuitive digital experiences.
+            </p>
+
+            <p class="intro__text" data-anim="up">
+              I&rsquo;m naturally curious and always trying to understand how people think
+              and interact with products. For me, good design isn&rsquo;t just about how it
+              looks &mdash; it&rsquo;s about how it feels and how effortlessly it works.
+            </p>
+
+          </div>
+        </div>
+
+        <!-- ---------- how I think ---------- -->
+        <section class="think">
+
+          <h2 class="think__title" data-anim="mask">How I Think</h2>
+
+          <ul class="think__grid">
+
+            <li class="think__card" data-anim="up">
+              <span class="think__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M9.4 9.3a2.7 2.7 0 1 1 3.4 2.6c-.6.2-1 .8-1 1.4v.6"/>
+                  <path d="M11.9 17h.01"/>
+                </svg>
+              </span>
+              <h3 class="think__name">I start with questions</h3>
+              <p class="think__desc">
+                Before designing anything, I step back and ask why. Understanding the real
+                problem always comes first.
+              </p>
+            </li>
+
+            <li class="think__card" data-anim="up">
+              <span class="think__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20.4s-7.4-4.6-7.4-9.6a4.2 4.2 0 0 1 7.4-2.7 4.2 4.2 0 0 1 7.4 2.7c0 5-7.4 9.6-7.4 9.6Z"/>
+                </svg>
+              </span>
+              <h3 class="think__name">I design with empathy</h3>
+              <p class="think__desc">
+                I care about how users feel. The goal is to make things simple, natural,
+                and frustration-free.
+              </p>
+            </li>
+
+            <li class="think__card" data-anim="up">
+              <span class="think__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3.5" y="3.5" width="7" height="7" rx="2"/>
+                  <rect x="13.5" y="3.5" width="7" height="7" rx="2"/>
+                  <rect x="3.5" y="13.5" width="7" height="7" rx="2"/>
+                  <rect x="13.5" y="13.5" width="7" height="7" rx="2"/>
+                </svg>
+              </span>
+              <h3 class="think__name">I care about the details</h3>
+              <p class="think__desc">
+                Spacing, hierarchy, micro-interactions &mdash; small things make a big
+                difference.
+              </p>
+            </li>
+
+          </ul>
+        </section>
+
+      </div>
+
+      <!-- ---------- when I'm not working ---------- -->
+      <section class="mood about__inner" data-stagger="90">
+
+        <div class="mood__copy">
+          <h2 class="mood__title" data-anim="up">When I&rsquo;m not working&hellip;</h2>
+          <p class="mood__text" data-anim="up">
+            When I&rsquo;m not designing, you&rsquo;ll find me binge-watching a series,
+            cooking something new just for fun, reading for hours, or laughing with
+            friends over nothing and everything. I value slow, simple moments &mdash;
+            they keep me grounded, inspired, and quietly creative.
+          </p>
+        </div>
+
+        <ul class="">
+          <img src="assets/images/mood-cooking.png" alt="Cooking in a pan"
+                   data-parallax="14" loading="lazy">
+        </ul>
+
+        <span class="mood__dot mood__dot--a" aria-hidden="true"></span>
+        <span class="mood__dot mood__dot--b" aria-hidden="true"></span>
+
+      </section>
+    </main>
+
+    <!-- ============================================================
+     FOOTER / CONTACT
+    ============================================================ -->
+    <footer class="outro" id="contact" data-stagger="110">
+
+      <div class="outro__inner">
+        <div class="outro__card" data-anim="zoom">
+
+          <span class="outro__aurora" aria-hidden="true"></span>
+
+          <div class="outro__body">
+
+            <h2 class="outro__title" data-anim="up">Have a project in mind?</h2>
+
+            <p class="outro__sub" data-anim="up">
+              Got a project or opportunity? I&rsquo;d love to hear about it.
+            </p>
+
+            <a class="mail" href="mailto:hello@ikramabir.com" data-anim="up">
+              <span class="mail__label">Email me</span>
+              <span class="mail__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/>
+                  <path d="m3 6.5 8.13 6.1a1.5 1.5 0 0 0 1.74 0L21 6.5"/>
+                </svg>
+              </span>
+            </a>
+
+            <ul class="social" data-anim="up">
+              <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="#" target="_blank" rel="noopener">Tiktok</a></li>
+            </ul>
+
+          </div>
+
+          <p class="outro__copy">&copy; <span id="year">2026</span> Ikram Abir &mdash;</p>
+
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
